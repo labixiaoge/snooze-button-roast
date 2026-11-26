@@ -7,7 +7,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const LINE =
-  "My alarm clock rang at 6 AM on a Saturday with the urgency of a fire drill in an empty building \u2014 buddy, the only emergency here is you.";
+  "My alarm went off at 6 AM on a Saturday like the building was on fire \u2014 relax, the only thing burning is my patience.";
 
 const OUTPUT = process.env.ENTRY_OUTPUT ?? "/output/entry.txt";
 

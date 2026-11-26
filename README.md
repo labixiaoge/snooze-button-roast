@@ -9,11 +9,11 @@ make.fun bounty entry: one line roasting an alarm clock that rings at
 
 ## The line
 
-> My alarm clock rang at 6 AM on a Saturday with the urgency of a fire drill in an empty building — buddy, the only emergency here is you.
+> My alarm went off at 6 AM on a Saturday like the building was on fire — relax, the only thing burning is my patience.
 
-136 characters. The alarm treats Saturday 6 AM like a five-alarm fire;
-the punchline turns its own urgency back on it — in an empty building,
-at 6 AM on a Saturday, the only emergency is the alarm itself.
+117 characters. The alarm treats Saturday 6 AM like a five-alarm fire;
+the punchline turns its own urgency back on it — nothing is burning
+except the sleeper's patience.
 
 ## Run it
 
